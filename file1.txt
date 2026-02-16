@@ -1,2 +1,4 @@
 this is file1.txt
 this line is from main branch
+
+the new line added to file1.txt
